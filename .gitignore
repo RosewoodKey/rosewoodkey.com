@@ -10,3 +10,6 @@
 .vscode/
 public/
 .hugo_build.lock
+
+# Claude Code local settings
+.claude/settings.local.json
